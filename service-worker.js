@@ -1,4 +1,4 @@
-const CACHE_NAME='checkin-legends-v12';
+const CACHE_NAME='checkin-legends-v14';
 const APP_SHELL=[
   './',
   './index.html',
